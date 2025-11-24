@@ -1,0 +1,9 @@
+/* src/index.css */
+@import "tailwindcss"; 
+
+/* OR, if using v3 style: */
+/*
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*/
